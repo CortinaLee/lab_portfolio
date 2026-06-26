@@ -1,0 +1,101 @@
+/*
+Author:
+Date:
+File Name:
+*/
+
+/* Style for body specifies a background color */
+body {
+	background: linear-gradient(to top right, #f4f4f4 0%, #629584 100%) no-repeat fixed center;
+	font-family: Geneva, Arial, sans-serif;
+	color: #213448;
+	margin: 20px;
+}
+
+label {
+	display: block;
+	margin-bottom: 5px;
+	font-weight: bold;
+}
+
+/* Style for the form-container element */
+.container {
+	display: grid;
+	grid-template-columns: 1fr;
+	/* Default to single column on small screens */
+	gap: 20px;
+}
+
+h2 {
+	/* Standard font size is 400. 
+	Anything over 700 is bold. */
+	font-weight: bold;
+	font-style: normal;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"] {
+	width: 100%;
+	padding: 8px;
+	margin-bottom: 10px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	border-color: #213448;
+	box-sizing: border-box;
+	/* Important for width calculation */
+}
+
+.customer-info,
+.payment-info {
+	padding: 15px;
+	border: 1px solid #213448;
+	border-radius: 8px;
+}
+
+/* Style rule for button element */
+button[type="submit"] {
+	background-color: #213448;
+	color: white;
+	padding: 12px 20px;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	font-size: 16px;
+	/* Center the button */
+	grid-column: 1 / -1;
+	/* Span the button across all columns */
+	justify-self: center;
+	/* Horizontally center the button within its grid cell */
+}
+
+button[type="submit"]:hover {
+	background-color: #021e2b;
+}
+
+/* Style for the footer element */
+footer {
+	position: fixed;
+	bottom: 0;
+	width: 100%;
+	font-size: 0.9em;
+	text-align: center;
+}
+
+/* Media query for tablet layout */
+@media only screen and (max-width: 767px) {
+
+	/* Hide footer */
+	footer {
+		display: none;
+	}
+}
+
+/* Tablet and Desktop Styles */
+@media (min-width: 768px) {
+	.container {
+		grid-template-columns: 1fr 1fr;
+		/* Two columns on larger screens */
+	}
+}

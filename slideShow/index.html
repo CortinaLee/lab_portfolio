@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Vacation Spots Slideshow</title>
+        <link rel="stylesheet" href="slideShow.css" />
+    </head>
+    <body>
+        <main class="calculator-card" aria-label="Vacation slideshow">
+            <h1>Vacation Spots Slideshow</h1>
+
+            <figure>
+                <a
+                    id="slide_link"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Open destination in a new tab"
+                >
+                    <img id="slide_image" alt="Loading slideshow…" />
+                </a>
+                <figcaption id="slide_text">Loading…</figcaption>
+            </figure>
+
+            <div id="footnote">
+                Click the photo to open the destination page.
+            </div>
+
+            <button
+                id="btnToggle"
+                class="control-btn"
+                type="button"
+                aria-pressed="false"
+            >
+                Pause
+            </button>
+
+            <p
+                id="error_box"
+                style="
+                    display: none;
+                    margin: 12px auto 0;
+                    max-width: 600px;
+                    color: #b00020;
+                    font-size: 0.9rem;
+                    line-height: 1.35;
+                "
+            ></p>
+        </main>
+
+        <script src="slideShow.js" defer></script>
+    </body>
+</html>

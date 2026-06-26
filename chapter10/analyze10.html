@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/styles10.css" />
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico" />
+    <title>Caribbean Destinations</title>
+</head>
+
+<body>
+    <div id="container">
+        <header>
+            <h1>Visit the Caribbean</h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="#">Places</a></li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <p class="box">
+                The Caribbean boasts several island hotspots for your
+                perfect getaway! Enjoy crystal clear waters, sandy white
+                beaches, and never-ending sun. Click the pictures below for
+                a larger view.
+            </p>
+
+            <div class="image-gallery">
+                <figure>
+                    <img src="images/trunk-bay-thumb.jpg" alt="Elevated view of Trunk Bay beach on St. John"
+                        data-full-image="images/trunk-bay.jpg" class="thumbnail" />
+                    <img src="images/sanjuan-thumb.jpg" alt="Elevated view of San Juan coast"
+                        data-full-image="images/sanjuan.jpg" class="thumbnail" />
+                    <img src="images/curacao-thumb.jpg" alt="The blue waters of Curacao"
+                        data-full-image="images/curacao.jpg" class="thumbnail" />
+                </figure>
+                <figure id="placeholder">
+                    <img src="" alt="" id="full-image" />
+                    <figcaption>
+                        <button onclick="showImage('trunk-bay')">
+                            Show Trunk Bay
+                        </button>
+                        <button onclick="showImage('sanjuan')">
+                            Show San Juan
+                        </button>
+                        <button onclick="showImage('curacao')">
+                            Show Curacao
+                        </button>
+                    </figcaption>
+                </figure>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; Christina All Rights Reserved</p>
+        </footer>
+    </div>
+    <script src="scripts/script.js"></script>
+</body>
+
+</html>

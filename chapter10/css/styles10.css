@@ -1,0 +1,107 @@
+body {
+	background-color: #cce6e3;
+}
+
+h1 {
+	font-size: 1.2em;
+}
+
+#container {
+	width: 80%;
+	margin: 0 auto;
+}
+
+header {
+	font-family: Arial, Helvetica, sans-serif;
+	margin-top: 0.2em;
+	text-align: center;
+	font-size: 2em;
+	font-weight: bold;
+}
+
+nav {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 1.25em;
+	font-weight: bold;
+	text-align: center;
+}
+
+nav ul {
+	padding: 0;
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+
+nav li {
+	display: inline;
+	list-style-type: none;
+	margin: 0.3em;
+	padding: 0.4em;
+}
+
+nav li a {
+	color: #213448;
+	text-decoration: none;
+}
+
+main {
+	display: block;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 1em;
+	margin-top: 0.5em;
+	padding: 1em;
+	border-radius: 6px;
+	background-color: #629584;
+	border: inset 0.2em#213448;
+}
+
+/* Style rule for the figure element to center it */
+figure {
+	text-align: center;
+	margin: 10px;
+}
+
+/* Style rule for the img element with 1em padding */
+img {
+	padding: 1em;
+	max-width: 100%;
+	/* Make images responsive */
+	height: auto;
+	margin-bottom: 5px;
+	/* Space between image and button */
+}
+
+.image-gallery {
+	display: flexbox;
+	/* Use flexbox for horizontal layout */
+	justify-content: center;
+	/* Center the items horizontally */
+	flex-wrap: wrap;
+	/* Allows items to wrap to the next line if needed */
+}
+
+/* Text box */
+.box {
+	background-color: #cce6e3;
+	max-width: 900px;
+	display: flex;
+	border: 2px solid #213448;
+	padding: 10px;
+	border-radius: 10px;
+	margin-left: auto;
+	margin-right: auto;
+	color: #213448;
+}
+
+button {
+	text-align: center;
+	padding: 10px;
+	border-radius: 10px;
+	color: #213448;
+}
+
+footer {
+	font-size: 0.9em;
+	text-align: center;
+	margin-top: 2em;
+}

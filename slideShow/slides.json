@@ -1,0 +1,39 @@
+{
+  "vacation_spots": [
+    {
+      "image_url": "images/maldives.jpeg",
+      "link_url": "https://en.wikipedia.org/wiki/Maldives",
+      "caption": "Maldives - Tropical paradise with crystal-clear waters"
+    },
+    {
+      "image_url": "images/paris.jpeg",
+      "link_url": "https://en.wikipedia.org/wiki/Paris",
+      "caption": "Paris - The city of lights and romance"
+    },
+    {
+      "image_url": "images/bali.jpeg",
+      "link_url": "https://en.wikipedia.org/wiki/Bali",
+      "caption": "Bali - Island of gods and beautiful beaches"
+    },
+    {
+      "image_url": "images/newyork.jpeg",
+      "link_url": "https://en.wikipedia.org/wiki/New_York_City",
+      "caption": "New York City - The city that never sleeps"
+    },
+    {
+      "image_url": "images/tokyo.jpeg",
+      "link_url": "https://en.wikipedia.org/wiki/Tokyo",
+      "caption": "Tokyo - A vibrant blend of tradition and modernity"
+    },
+    {
+      "image_url": "images/santorini.jpeg",
+      "link_url": "https://en.wikipedia.org/wiki/Santorini",
+      "caption": "Santorini - Stunning sunsets and whitewashed buildings"
+    },
+    {
+      "image_url": "images/kyoto.jpeg",
+      "link_url": "https://en.wikipedia.org/wiki/Kyoto",
+      "caption": "Kyoto - Historic temples and beautiful gardens"
+    }
+  ]
+}
